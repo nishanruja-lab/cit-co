@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Citra & Co. — handmade ceramics and thoughtful objects for calm homes.">
+  <title>Citra & Co. | Sunlit Objects & Elements</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="home.js" defer></script>
+</head>
+<body class="citra-site home-page">
+  <div class="page-shell">
+    <!-- Header / navigation -->
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Citra and Co. Home"><span class="brand-mark">C&amp;</span><span class="brand-name">CITRA<br><small>&amp; CO.</small></span></a>
+      <nav id="home-nav" class="desktop-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="shop.html">Shop</a><a href="index.html#collections">Collections</a><a href="index.html#journal">Journal</a><a href="index.html#about">About</a><a href="studio.html">Studio</a></nav>
+      <div class="header-actions"><a class="header-book" href="studio.html#booking">Book a visit</a><button class="bag" type="button" data-bag>Bag (0)</button><button id="menu-toggle" class="home-menu-toggle" type="button" aria-controls="home-nav" aria-expanded="false" aria-label="Open menu">☰</button></div>
+    </header>
+
+    <!-- Hero heading -->
+    <section class="hero-heading" id="home">
+      <p id="home-greeting" class="eyebrow">Objects for everyday living</p>
+      <h1>SUNLIT OBJECTS &amp; ELEMENTS<br><span>FOR CALM HOMES</span></h1>
+    </section>
+
+    <!-- Main hero -->
+    <section class="hero" id="collections">
+      <div class="hero-copy">
+        <p>Handmade ceramics, dried botanicals and warm citrus tones — curated pieces that bring the slow glow of a late afternoon into every room.</p>
+        <p class="season">NEW SEASON · AUTUMN EDIT 2026</p>
+        <h2>OUR SIGNATURE COLLECTION</h2>
+        <div id="hero-finishes" class="flex flex-wrap items-center gap-2 py-2" aria-label="Choose a vase finish"></div>
+        <p>Each vessel is thrown by hand in small batches, glazed in soft mineral whites and peach clay. Pair them with seasonal stems for an effortless still life.</p>
+        <a class="button" href="shop.html">SHOP NOW</a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of handmade vase, botanicals and citrus">
+        <svg viewBox="0 0 560 330" role="img" aria-hidden="true">
+          <ellipse cx="280" cy="298" rx="220" ry="12" fill="#ded8d0" opacity=".55"/>
+          <g stroke="#667d56" stroke-width="4" stroke-linecap="round" fill="none">
+            <path d="M190 235 Q180 160 145 70 M190 235 Q210 150 230 68 M190 235 Q175 140 175 55"/>
+          </g>
+          <g fill="#718b5e">
+            <ellipse cx="145" cy="88" rx="7" ry="17" transform="rotate(-55 145 88)"/><ellipse cx="158" cy="125" rx="7" ry="18" transform="rotate(55 158 125)"/>
+            <ellipse cx="221" cy="94" rx="7" ry="18" transform="rotate(38 221 94)"/><ellipse cx="206" cy="145" rx="7" ry="18" transform="rotate(-42 206 145)"/>
+            <ellipse cx="176" cy="69" rx="6" ry="15" transform="rotate(-10 176 69)"/><ellipse cx="177" cy="174" rx="7" ry="18" transform="rotate(45 177 174)"/>
+          </g>
+          <ellipse cx="190" cy="245" rx="68" ry="70" fill="#e5e2dc" opacity=".4"/>
+          <path d="M139 190 Q140 160 190 160 Q240 160 241 190 L252 265 Q250 294 190 296 Q130 294 128 265Z" fill="#fbfaf7"/>
+          <ellipse cx="190" cy="190" rx="51" ry="12" fill="#fff" opacity=".8"/>
+          <rect id="hero-vase" x="390" y="125" width="56" height="120" rx="18" fill="#efb49c"/>
+          <ellipse id="hero-vase-rim" cx="418" cy="126" rx="28" ry="8" fill="#e9a88d"/>
+          <path d="M418 126 Q404 83 392 48 M418 126 Q432 78 450 56" stroke="#72885d" stroke-width="4" fill="none"/>
+          <ellipse cx="392" cy="60" rx="8" ry="19" fill="#81936b" transform="rotate(-35 392 60)"/>
+          <ellipse cx="449" cy="67" rx="8" ry="18" fill="#81936b" transform="rotate(38 449 67)"/>
+          <path d="M380 247 H458" stroke="#e6a68b" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="312" cy="256" r="29" fill="#f18b32"/><circle cx="352" cy="246" r="25" fill="#ed7d24"/>
+          <circle cx="305" cy="247" r="8" fill="#ffb15d" opacity=".7"/>
+          <path d="M475 270 Q512 232 544 266 Q514 306 475 270Z" fill="#f18b32"/>
+          <path d="M478 269 Q512 270 541 266 M500 247 Q504 269 510 290" stroke="#ffd19d" stroke-width="3" fill="none"/>
+          <circle cx="83" cy="286" r="10" fill="#ed832b"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Numbers and quote -->
+    <section class="proof-strip">
+      <div class="stats"><div><strong data-target="12000" data-suffix="+">12,000+</strong><small>HAPPY HOMES</small></div><div><strong data-target="340">340</strong><small>HANDMADE PIECES</small></div></div>
+      <div class="quote"><span>“</span><p>“The peach vase changed the whole mood of our living room. It feels like golden hour all day long.”<small>— AMARA L., COLOMBO</small></p><div class="quote-controls flex gap-2"><button id="quote-prev" type="button" aria-label="Previous testimonial">←</button><span id="quote-dots" class="flex gap-1"></span><button id="quote-next" type="button" aria-label="Next testimonial">→</button></div></div>
+    </section>
+
+    <!-- Feature cards -->
+    <section class="feature-grid">
+      <div class="citrus-tile">
+        <svg viewBox="0 0 300 220" aria-hidden="true">
+          <circle cx="120" cy="100" r="49" fill="#f28b36"/><circle cx="120" cy="100" r="39" fill="none" stroke="#fff0dc" stroke-width="3"/>
+          <circle cx="177" cy="75" r="58" fill="#f28b36"/><circle cx="177" cy="75" r="47" fill="none" stroke="#fff0dc" stroke-width="3"/>
+          <g stroke="#fff0dc" stroke-width="3"><path d="M120 61V139 M81 100H159 M92 72L148 128 M148 72L92 128 M177 28V122 M130 75H224 M144 42L210 108 M210 42L144 108"/></g>
+          <path d="M151 132 Q204 122 228 164 Q186 191 151 132Z" fill="#ed7f2b" stroke="#fff0dc" stroke-width="3"/>
+          <circle cx="78" cy="177" r="22" fill="#faf9f5"/>
+        </svg>
+      </div>
+      <div class="ritual-tile">
+        <p id="collection-name" class="season">SMALL RITUALS</p><p id="collection-description">Tableware, candles and trinket dishes for slow mornings.</p>
+        <div class="ritual-products"><span class="cup"></span><span class="dish"></span><span class="candle"></span></div>
+        <small>CUP &nbsp;&nbsp;&nbsp;&nbsp; DISH &nbsp;&nbsp;&nbsp;&nbsp; CANDLE</small>
+        <div id="collection-dots" class="dots flex justify-center gap-2"></div><a id="collection-link" class="home-text-link" href="shop.html?cat=tableware">Shop collection</a>
+      </div>
+      <div class="fresh-tile">
+        <p class="season">FRESH PICKS</p>
+        <div class="big-orange"><span></span></div>
+        <p id="fresh-name">Valencia Orange</p><div class="tile-controls flex justify-center gap-3"><button id="fresh-prev" type="button" aria-label="Previous orange">←</button><button id="fresh-next" type="button" aria-label="Next orange">→</button></div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits" id="about">
+      <div class="benefit-intro"><h2>CRAFTED SLOWLY, <span>DELIVERED WARMLY</span></h2><p>Every order is wrapped in recycled paper and dried orange peel — a small, fragrant hello from our studio.</p><small>Slow craft · Kind hands</small></div>
+      <div class="benefit-card"><small>FREE SHIPPING</small><strong>$0</strong><span>orders over $80</span></div>
+      <div class="benefit-card"><small>HANDMADE</small><strong>100%</strong><span>small-batch ceramics</span></div>
+      <div class="benefit-card"><small>EASY RETURNS</small><strong>30d</strong><span>no questions asked</span></div>
+    </section>
+
+    <!-- Product showcase -->
+    <section class="product-showcase" id="shop">
+      <div class="product-still-life">
+        <span class="tag tag-one">NEW</span><span class="tag tag-two">BEST</span>
+        <div class="fruit-bowl"><div class="bowl-fruits"><i></i><i></i><i></i><i></i><i></i></div><div class="bowl"></div></div>
+        <div class="single-fruit"></div>
+        <div class="mini-vase"><i></i><i></i></div>
+        <div class="leaf-sprig"></div>
+      </div>
+      <article class="product-card">
+        <div class="product-card-top"><small>STUDIO PIECE</small><b>★ 4.8</b></div>
+        <h2>AMBER BUD VASE</h2>
+        <div class="vase-preview"><div class="mini-amber-vase"></div></div>
+        <div id="product-finishes" class="flex flex-wrap items-center gap-2 py-2" aria-label="Choose product finish"></div>
+        <p>Hand-glazed stoneware, 14cm. Perfect for a single stem or dried grass.</p>
+        <div class="product-actions"><a href="shop.html?product=amber-bud-vase">DETAILS</a><button type="button" class="button" data-home-add="amber-bud-vase">ADD — $48</button><button type="button" class="home-text-link" data-home-add="citrus-bowl">+ Add the bowl</button></div>
+      </article>
+    </section>
+
+    <!-- Journal -->
+    <section class="journal-grid" id="journal">
+      <div class="journal-promo"><h2>DESIGNING FOR<br>STILLNESS</h2><p>Our journal explores the small details that make a home feel restful — natural light, honest materials and the colour of ripe fruit.</p><button id="journal-toggle" class="home-text-link" type="button" aria-expanded="false" aria-controls="journal-extra">Read the journal</button><a href="#studio">STYLING GUIDE</a></div>
+      <article class="journal-copy"><small>JOURNAL · <span id="reading-time">05 MIN</span></small><h2>FIVE WAYS TO STYLE <span>CITRUS TONES</span></h2><p>Warm oranges pair beautifully with chalky whites and soft greys. Start with one hero object and build around it.</p><h3>INSIDE</h3><p>— Choosing a focal piece<br>— Layering texture with dried stems<br>— Balancing warm and cool</p><div id="journal-extra" hidden><p>Group smaller objects in odd numbers.</p><p>Leave space around your favourite piece so it stands out.</p></div></article>
+      <div class="look-card"><h3>SHOP THE LOOK</h3><div class="look-inner"><small>MORNING SET</small><b>$96</b><div class="look-objects"><i></i><i></i><i></i></div></div><button type="button" class="button mt-2" data-home-add="morning-set">Add set to bag</button></div>
+    </section>
+
+    <!-- Studio and newsletter -->
+    <section class="bottom-grid" id="studio">
+      <div class="studio-copy"><h2>VISIT OUR STUDIO</h2><small>OPEN THU – SUN · 10AM – 6PM</small><p>Come by for tea, browse seconds at studio prices, or book a private pottery session for two.</p><a class="button" href="studio.html#booking">BOOK A VISIT</a></div>
+      <div class="newsletter" id="contact"><div><small>THE CITRA LETTER</small><h2>SEASONAL NOTES, ONCE A MONTH</h2><p>New collections, studio stories and 10% off your first order.</p><form class="newsletter-form" id="newsletter-form" novalidate><label class="sr-only" for="email">Your email</label><input id="email" type="email" placeholder="Your email" required><button type="submit">JOIN</button></form><p class="form-message" aria-live="polite"></p></div><div class="line-flower" aria-hidden="true">♧</div></div>
+    </section>
+
+    <footer class="site-footer"><span>© <span data-year></span> CITRA &amp; CO. — HANDMADE WITH WARMTH</span><div><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="studio.html">Studio</a></div></footer>
+  </div>
+  <button id="back-to-top" type="button" class="button home-back-top" hidden>Back to top ↑</button>
+  <p id="home-feedback" class="home-toast" role="status" hidden></p>
+</body>
+</html>
